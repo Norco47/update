@@ -1,1 +1,157 @@
+# ==== AI ====
+openai.com
+chatgpt.com
+oaiusercontent.com
+oaistatic.com
+auth0.openai.com
+api.openai.com
+anthropic.com
+claude.ai
+claudeusercontent.com
+gemini.google.com
+ai.google.dev
+makersuite.google.com
+deepmind.com
+huggingface.co
+replicate.com
+runpod.io
+civitai.com
+midjourney.com
+
+# ==== Microsoft / Copilot ====
+copilot.microsoft.com
+bing.com
+bingapis.com
+microsoft.com
+live.com
+msn.com
+
+# ==== Google / YouTube ====
+google.com
+gstatic.com
+googleapis.com
+youtube.com
+youtu.be
+ytimg.com
+googlevideo.com
+youtubei.googleapis.com
+
+# ==== Meta ====
+facebook.com
+fbcdn.net
+instagram.com
+cdninstagram.com
+threads.net
+whatsapp.com
+whatsapp.net
+
+# ==== X / Twitter ====
+x.com
+twitter.com
+t.co
+twimg.com
+
+# ==== Reddit ====
+reddit.com
+redd.it
+redditmedia.com
+redditstatic.com
+
+# ==== Discord ====
+discord.com
+discord.gg
+discord.media
+
+# ==== Telegram ====
+telegram.org
+telegram.me
+telegram.dog
+t.me
+cdn-telegram.org
+
+# ==== Developer ====
+github.com
+githubusercontent.com
+githubassets.com
+github.io
+raw.githubusercontent.com
+gitlab.com
+docker.com
+docker.io
+npmjs.com
+nodejs.org
+python.org
+
+# ==== Streaming ====
+spotify.com
+scdn.co
+netflix.com
+nflxvideo.net
+nflximg.net
+nflxext.com
+disneyplus.com
+bamgrid.com
+hulu.com
+
+# ==== Gaming ====
+steampowered.com
+steamcommunity.com
+steamstatic.com
+steamusercontent.com
+epicgames.com
+unrealengine.com
+battle.net
+blizzard.com
+
+# ==== CDN / Cloudflare ====
+cloudflare.com
+cloudflare-dns.com
+cloudfront.net
+akamaihd.net
+fastly.net
+cdn77.org
+
+# ==== Payments ====
+paypal.com
+stripe.com
+wise.com
+payoneer.com
+
+# ==== Productivity ====
+notion.so
+notion.site
+notionusercontent.com
+dropbox.com
+dropboxusercontent.com
+figma.com
+figmausercontent.com
+
+# ==== Adult ====
+pornhub.com
+phncdn.com
+xvideos.com
+xvideos-cdn.com
+xnxx.com
+xnxx-cdn.com
+redtube.com
+spankbang.com
+brazzers.com
+youporn.com
+porndig.com
+tnaflix.com
+hclips.com
+xhamster.com
+xhamsterlive.com
+
+# ==== Torrent Trackers (без клиентов) ====
+rutracker.org
+rutracker.net
+nnmclub.to
+nnmclub.li
+1337x.to
+1337x.st
+rarbg.to
+rarbgmirror.com
+thepiratebay.org
+tpb.party
 
